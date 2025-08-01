@@ -1,0 +1,64 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Swogyan's Portfolio</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+    }
+
+    .background {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: -1;
+      object-fit: cover;
+    }
+
+    .overlay {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding-top: 20vh;
+    }
+
+    h1 {
+      font-size: 3rem;
+    }
+
+    .section {
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Replace this with your own GIF -->
+  <video class="background" autoplay loop muted>
+    <source src="frieren.mp4" type="video/mp4" />
+    <!-- fallback GIF -->
+    <img src="your-background.gif" class="background" />
+  </video>
+
+  <div class="overlay">
+    <h1>👋 Hi, I'm Swogyan</h1>
+    <p>Developer | Designer | Dreamer</p>
+
+    <div class="section">
+      <h2>Projects</h2>
+      <ul>
+        <li>💡 LSTM Stock Predictor</li>
+        <li>🕹️ Procedural Survival Game</li>
+        <li>🏠 Real Estate Tokenizer</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
